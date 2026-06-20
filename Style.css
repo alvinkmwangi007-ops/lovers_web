@@ -1,0 +1,84 @@
+/* General page styling */
+body {
+    background: linear-gradient(to bottom right, pink, white);
+    font-family: 'Segoe UI', cursive, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    /* Center everything */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* prevent scrollbars when emojis float */
+}
+
+/* Main container */
+main {
+    background-color: white;
+    border: 3px solid maroon;
+    border-radius: 20px;
+    padding: 60px;
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0 10px 25px rgba(128, 0, 0, 0.4);
+    text-align: center;
+}
+
+/* Header */
+.main-header {
+    color: maroon;
+    font-size: 3em;
+    margin-bottom: 25px;
+}
+
+/* Text */
+.main-text {
+    color: pink;
+    font-size: 1.8em;
+    margin-bottom: 40px;
+}
+
+/* Button */
+.button {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.3em;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.button:hover {
+    background-color: pink;
+    color: maroon;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px pink;
+}
+
+/* Rose, sparkle, kiss emojis */
+.rose {
+    position: absolute;
+    bottom: 0;
+    font-size: 2.5rem;
+    animation: floatBloom 5s ease-out forwards;
+}
+
+/* Blooming + floating animation */
+@keyframes floatBloom {
+    0% {
+        transform: scale(0.5) translateY(0);
+        opacity: 0;
+    }
+    30% {
+        transform: scale(1.3) translateY(-50px);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) translateY(-300px);
+        opacity: 0;
+    }
+}
